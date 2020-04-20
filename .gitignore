@@ -1,2 +1,4 @@
 *.html
 *.lst
+config.bat
+node_modules
